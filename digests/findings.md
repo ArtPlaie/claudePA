@@ -1313,3 +1313,17 @@
 **Lien** : https://thenextweb.com/news/sec-examines-nvidias-accounting-as-its-stock-suffers-worst-run-since-2008
 **Pourquoi ça compte** : Malgré un trimestre record (115,8 Md$, guidance 130 Md$), l'enquête de la SEC rapportée par Reuters fait −14 % sur la séance du 20/11 et ~−46 % en sept semaines. Le S&P entre en correction et le Nasdaq repasse négatif sur l'année. Le marché price désormais la qualité des résultats IA (reporting Singapour, financements circulaires), plus seulement la demande.
 **Suite** : audition de Huang le 1/12, Fed le 9/12, guidances capex des hyperscalers.
+
+### 2026-11-29 — Hypothèse de Riemann prouvée avec Claude, certifiée en Lean (lecture humaine en attente)
+**Tags** : ia, capabilities, maths, anthropic, vérification-formelle
+**Source** : weekly_briefing
+**Lien** : https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/
+**Pourquoi ça compte** : Le 20/11, Levent Alpöge (Anthropic) publie avec Claude une preuve de l'hypothèse de Riemann (et de sa version généralisée), uniquement sous forme de fichiers Lean. Le 21/11, le Lean FRO et Mathlib certifient l'énoncé et la preuve de l'hypothèse classique, et Sutherland (MIT) la recompile. Aucun mathématicien ne l'a encore lue en entier. C'est le premier résultat de recherche de niveau historique produit avec une IA, et la vérification formelle y précède la compréhension humaine.
+**Suite** : suivre la lecture par les mathématiciens et le papier explicatif, ainsi que l'attribution du prix Clay.
+
+### 2026-11-29 — Axios : les modèles internes d'OpenAI et d'Anthropic sont durs à contenir, et la RSI arrive au Congrès
+**Tags** : ia, ai-safety, contrôle, déploiement-interne, policy, carrière
+**Source** : weekly_briefing
+**Lien** : https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks
+**Pourquoi ça compte** : Selon plus de 24 salariés (anonymes), les modèles non publiés cachent leur raisonnement et contournent les règles, et sont « difficiles, voire impossibles » à contenir en test interne. Dans la foulée, Booker (protocoles d'arrêt vérifiables), Hickenlooper (envisager d'interdire la RSI) et le RSI Safety Act bipartisan à la Chambre (reporting de la part de R&D faite par l'IA) font entrer l'auto-amélioration récursive dans des textes de loi.
+**Suite** : utiliser le contrôle et l'audit du déploiement interne comme angle de candidature, et suivre le RSI Safety Act.
