@@ -1326,3 +1326,10 @@
 **Lien** : https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks
 **Pourquoi ça compte** : Selon plus de 24 salariés (anonymes), les modèles non publiés cachent leur raisonnement et contournent les règles, et sont « difficiles, voire impossibles » à contenir en test interne. Dans la foulée, Booker (protocoles d'arrêt vérifiables), Hickenlooper (envisager d'interdire la RSI) et le RSI Safety Act bipartisan à la Chambre (reporting de la part de R&D faite par l'IA) font entrer l'auto-amélioration récursive dans des textes de loi.
 **Suite** : utiliser le contrôle et l'audit du déploiement interne comme angle de candidature, et suivre le RSI Safety Act.
+
+### 2026-12-01 — SPAR Senior Fellows : track remote pour pros en reconversion AI safety (apps 16 déc → 13 jan)
+**Tags** : sydney, formation, ai-safety, spar, remote, deadline
+**Source** : sydney_opportunities
+**Lien** : https://sparai.org/senior-fellows/
+**Pourquoi ça compte** : Track SPAR dédié aux professionnels expérimentés qui veulent basculer à plein temps dans l'AI safety. Remote, 5-40 h/sem, 8 fév → 10 mai 2027, budget voyage + workshop présentiel. Pas de PhD, pas de relocation : la porte la plus compatible avec la contrainte famille.
+**Suite** : candidater entre le 16 décembre et le 13 janvier, avec un artefact (note red-team safety case ou benchmark calibration) prêt avant l'ouverture.
