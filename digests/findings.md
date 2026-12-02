@@ -1332,3 +1332,9 @@
 **Lien** : https://sparai.org/senior-fellows/
 **Pourquoi ça compte** : Track SPAR dédié aux professionnels expérimentés qui veulent basculer à plein temps dans l'AI safety. Remote, 5-40 h/sem, 8 fév → 10 mai 2027, budget voyage + workshop présentiel. Pas de PhD, pas de relocation : la porte la plus compatible avec la contrainte famille.
 **Suite** : candidater entre le 16 décembre et le 13 janvier, avec un artefact (note red-team safety case ou benchmark calibration) prêt avant l'ouverture.
+### 2026-12-02 — Epoch AI Data & Trends : poste remote centré sur l'estimation chiffrée sous incertitude
+**Tags** : ai-safety, job, remote, forecasting, epoch
+**Source** : ai_jobs_formations
+**Lien** : https://jobs.lever.co/epoch-ai/de7b4c71-ece2-454a-be70-e7b75c5f3b23
+**Pourquoi ça compte** : C'est différent du poste evals repéré en juillet. Ici l'équipe Data & Trends (data centers, supply chain, impacts) recrute sur un critère principal : faire des estimations chiffrées avec peu d'info et raisonner proprement sur l'incertitude. C'est le cœur du profil poker/trading. Le poste est full remote, rolling, sans diplôme exigé, payé 115-185 k$. Seule limite : il faut chevaucher les horaires entre UTC-8 et UTC+1, ce qui passe depuis la France mais coince depuis Sydney.
+**Suite** : candidater (CV seul, pas de lettre), et négocier le fuseau si le départ pour Sydney se précise.
