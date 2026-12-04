@@ -1338,3 +1338,10 @@
 **Lien** : https://jobs.lever.co/epoch-ai/de7b4c71-ece2-454a-be70-e7b75c5f3b23
 **Pourquoi ça compte** : C'est différent du poste evals repéré en juillet. Ici l'équipe Data & Trends (data centers, supply chain, impacts) recrute sur un critère principal : faire des estimations chiffrées avec peu d'info et raisonner proprement sur l'incertitude. C'est le cœur du profil poker/trading. Le poste est full remote, rolling, sans diplôme exigé, payé 115-185 k$. Seule limite : il faut chevaucher les horaires entre UTC-8 et UTC+1, ce qui passe depuis la France mais coince depuis Sydney.
 **Suite** : candidater (CV seul, pas de lettre), et négocier le fuseau si le départ pour Sydney se précise.
+
+### 2026-12-04 — HAS prévention CV (nov. 2026) : pas de cible LDL, non aux oméga-3 et à l'aspirine en primaire
+**Tags** : santé, publique, sylvain, cardio
+**Source** : health_watch
+**Lien** : https://www.has-sante.fr/jcms/p_3260825/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire
+**Pourquoi ça compte** : 1re reco HAS globale en prévention CV depuis 2018, en divergence assumée avec l'ESC : statine à dose fixe au lieu d'une cible LDL en prévention secondaire, statine en primaire selon le cumul de facteurs de risque, SCORE2 facultatif. Recommandation forte contre les oméga-3, l'aspirine et la cholestyramine en prévention primaire.
+**Suite** : info pure (sert de référence FR si un bilan lipidique ou une question de statine/oméga-3 se présente)
