@@ -1338,3 +1338,10 @@
 **Lien** : https://jobs.lever.co/epoch-ai/de7b4c71-ece2-454a-be70-e7b75c5f3b23
 **Pourquoi ça compte** : C'est différent du poste evals repéré en juillet. Ici l'équipe Data & Trends (data centers, supply chain, impacts) recrute sur un critère principal : faire des estimations chiffrées avec peu d'info et raisonner proprement sur l'incertitude. C'est le cœur du profil poker/trading. Le poste est full remote, rolling, sans diplôme exigé, payé 115-185 k$. Seule limite : il faut chevaucher les horaires entre UTC-8 et UTC+1, ce qui passe depuis la France mais coince depuis Sydney.
 **Suite** : candidater (CV seul, pas de lettre), et négocier le fuseau si le départ pour Sydney se précise.
+
+### 2026-12-04 — Musée Maillol rouvre (janv. 2027) : rétrospective Séraphine de Senlis à suivre
+**Tags** : local, art, isa, paris
+**Source** : local_activities
+**Lien** : https://museemaillol.com/exhibitions
+**Pourquoi ça compte** : Le musée Maillol rouvre le 13 janvier 2027 sous une nouvelle direction (les petits-fils de Dina Vierny) avec « Dina Vierny, l'art et la liberté » (jusqu'au 2 mai). L'exposition suivante annoncée est une rétrospective Séraphine de Senlis coproduite avec le Centre Pompidou-Metz. C'est rare, et c'est pile la peinture figurative et singulière qui parle à Isa.
+**Suite** : surveiller les dates de Séraphine au printemps 2027 et la mettre dans le mail local_activities dès l'ouverture des réservations.
