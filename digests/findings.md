@@ -1344,3 +1344,9 @@
 **Lien** : https://www.has-sante.fr/jcms/p_3260825/fr/risque-cardiovasculaire-global-evaluation-et-prise-en-charge-en-medecine-de-premier-recours-prevention-primaire-et-prevention-secondaire
 **Pourquoi ça compte** : 1re reco HAS globale en prévention CV depuis 2018, en divergence assumée avec l'ESC : statine à dose fixe au lieu d'une cible LDL en prévention secondaire, statine en primaire selon le cumul de facteurs de risque, SCORE2 facultatif. Recommandation forte contre les oméga-3, l'aspirine et la cholestyramine en prévention primaire.
 **Suite** : info pure (sert de référence FR si un bilan lipidique ou une question de statine/oméga-3 se présente)
+### 2026-12-04 — Musée Maillol rouvre (janv. 2027) : rétrospective Séraphine de Senlis à suivre
+**Tags** : local, art, isa, paris
+**Source** : local_activities
+**Lien** : https://museemaillol.com/exhibitions
+**Pourquoi ça compte** : Le musée Maillol rouvre le 13 janvier 2027 sous une nouvelle direction (les petits-fils de Dina Vierny) avec « Dina Vierny, l'art et la liberté » (jusqu'au 2 mai). L'exposition suivante annoncée est une rétrospective Séraphine de Senlis coproduite avec le Centre Pompidou-Metz. C'est rare, et c'est pile la peinture figurative et singulière qui parle à Isa.
+**Suite** : surveiller les dates de Séraphine au printemps 2027 et la mettre dans le mail local_activities dès l'ouverture des réservations.
