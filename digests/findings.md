@@ -1350,3 +1350,9 @@
 **Lien** : https://museemaillol.com/exhibitions
 **Pourquoi ça compte** : Le musée Maillol rouvre le 13 janvier 2027 sous une nouvelle direction (les petits-fils de Dina Vierny) avec « Dina Vierny, l'art et la liberté » (jusqu'au 2 mai). L'exposition suivante annoncée est une rétrospective Séraphine de Senlis coproduite avec le Centre Pompidou-Metz. C'est rare, et c'est pile la peinture figurative et singulière qui parle à Isa.
 **Suite** : surveiller les dates de Séraphine au printemps 2027 et la mettre dans le mail local_activities dès l'ouverture des réservations.
+### 2026-12-06 — Anthropic repousse son prochain modèle et propose une limite de vitesse légale sur la RSI
+**Tags** : ia, ai-safety, policy, rsi, anthropic, carrière
+**Source** : weekly_briefing
+**Lien** : https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+**Pourquoi ça compte** : « We Must Pace the Frontier, Part 2 » (30/11) annonce un pretraining décalé à janvier, plus de 100 personnes basculées vers la safety et la sécurité, et une règle interne de 14 jours sans recherche sur les capacités pour chaque nouveau modèle. Il propose aussi cinq principes de loi, dont un délai de 60 à 90 jours avant qu'un modèle aide à construire son successeur et des évaluateurs embarqués chez les labos. OpenAI propose des plafonds de capacité le même jour, et DeepMind revendique la RSI.
+**Suite** : suivre la reprise du texte par le Congrès démocrate en janvier ; les postes d'audit et d'évaluateur embarqué sont l'angle de candidature.
