@@ -1356,3 +1356,9 @@
 **Lien** : https://darioamodei.com/post/we-must-pace-the-frontier-part-2
 **Pourquoi ça compte** : « We Must Pace the Frontier, Part 2 » (30/11) annonce un pretraining décalé à janvier, plus de 100 personnes basculées vers la safety et la sécurité, et une règle interne de 14 jours sans recherche sur les capacités pour chaque nouveau modèle. Il propose aussi cinq principes de loi, dont un délai de 60 à 90 jours avant qu'un modèle aide à construire son successeur et des évaluateurs embarqués chez les labos. OpenAI propose des plafonds de capacité le même jour, et DeepMind revendique la RSI.
 **Suite** : suivre la reprise du texte par le Congrès démocrate en janvier ; les postes d'audit et d'évaluateur embarqué sont l'angle de candidature.
+### 2026-12-11 — Festival mondial du Cirque de Demain : rendez-vous annuel fin janvier (Paris 12e)
+**Tags** : local, famille, spectacle, paris
+**Source** : local_activities
+**Lien** : https://www.cirquededemain.paris/
+**Pourquoi ça compte** : Compétition mondiale des jeunes circassiens, chaque année fin janvier au Cirque Phénix (pelouse de Reuilly). Format numéros courts, tout public, avec une matinée le samedi et le palmarès le dimanche après-midi. C'est le meilleur cirque « prouesses » accessible en famille, à ~1h de Bois-le-Roi. L'édition 2027 (46e) a lieu du 21 au 24 janvier.
+**Suite** : info pure. Réserver la matinée du samedi dès décembre chaque année.
