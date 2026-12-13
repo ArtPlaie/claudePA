@@ -1362,3 +1362,9 @@
 **Lien** : https://www.cirquededemain.paris/
 **Pourquoi ça compte** : Compétition mondiale des jeunes circassiens, chaque année fin janvier au Cirque Phénix (pelouse de Reuilly). Format numéros courts, tout public, avec une matinée le samedi et le palmarès le dimanche après-midi. C'est le meilleur cirque « prouesses » accessible en famille, à ~1h de Bois-le-Roi. L'édition 2027 (46e) a lieu du 21 au 24 janvier.
 **Suite** : info pure. Réserver la matinée du samedi dès décembre chaque année.
+### 2026-12-13 — La NSA filtre déjà les modèles frontière en secret ; Microsoft demande un pouvoir d'arrêt légal
+**Tags** : ia, ai-safety, policy, nsa, régulation, carrière
+**Source** : weekly_briefing
+**Lien** : https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models
+**Pourquoi ça compte** : Selon Axios (6/12, sources anonymes), la NSA examine les modèles non publiés et en a rejeté ou freiné plusieurs, après que les labos ont signalé des progrès en cryptanalyse. Le 8/12, Brad Smith (Microsoft) demande une loi en 2027 avec évaluations pré-sortie obligatoires et pouvoir de suspendre une sortie, et Anthropic interdit à Claude toute recherche d'attaques crypto, même pour les clients vérifiés. Le régulateur de la frontière existe donc déjà, de fait et sans base légale publique.
+**Suite** : suivre la loi fédérale de 2027 (SAFE AI Act, proposition Microsoft) ; pour la carrière, cibler les évaluateurs tiers (METR, Apollo, AISI UK/AU) plutôt que la filière gouvernementale US.
