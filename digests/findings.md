@@ -1368,3 +1368,9 @@
 **Lien** : https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models
 **Pourquoi ça compte** : Selon Axios (6/12, sources anonymes), la NSA examine les modèles non publiés et en a rejeté ou freiné plusieurs, après que les labos ont signalé des progrès en cryptanalyse. Le 8/12, Brad Smith (Microsoft) demande une loi en 2027 avec évaluations pré-sortie obligatoires et pouvoir de suspendre une sortie, et Anthropic interdit à Claude toute recherche d'attaques crypto, même pour les clients vérifiés. Le régulateur de la frontière existe donc déjà, de fait et sans base légale publique.
 **Suite** : suivre la loi fédérale de 2027 (SAFE AI Act, proposition Microsoft) ; pour la carrière, cibler les évaluateurs tiers (METR, Apollo, AISI UK/AU) plutôt que la filière gouvernementale US.
+### 2026-12-14 — Wassail : rituel annuel des arbres fruitiers le 17 janvier
+**Tags** : serendipity, famille, jardin, rituel, annuel
+**Source** : serendipity
+**Lien** : https://en.wikipedia.org/wiki/Apple_Wassail
+**Pourquoi ça compte** : Coutume des vergers anglais (Old Twelfth Night, 17 janvier) : cidre chaud sur les racines, pain grillé au cidre dans les branches pour les rouges-gorges, chant + boucan. Rituel familial gratuit, 20 min, qui remplit le creux le plus mort de l'année ; candidat à tradition récurrente.
+**Suite** : info pure — rappel annuel mi-janvier.
