@@ -1374,3 +1374,9 @@
 **Lien** : https://en.wikipedia.org/wiki/Apple_Wassail
 **Pourquoi ça compte** : Coutume des vergers anglais (Old Twelfth Night, 17 janvier) : cidre chaud sur les racines, pain grillé au cidre dans les branches pour les rouges-gorges, chant + boucan. Rituel familial gratuit, 20 min, qui remplit le creux le plus mort de l'année ; candidat à tradition récurrente.
 **Suite** : info pure — rappel annuel mi-janvier.
+### 2026-12-18 — HOVON150 : ivosidenib + chimio intensive, nouveau standard dans la LAM IDH1
+**Tags** : santé, publique, oncologie, hématologie
+**Source** : health_watch
+**Lien** : https://ascopost.com/articles/2026/12-december/addition-of-ivosidenib-to-intensive-chemotherapy-in-idh1-mutated-aml/
+**Pourquoi ça compte** : phase 3 contre placebo (n=487, NEJM du 13 décembre 2026). Survie sans événement à 2 ans de 74 % contre 35 %, survie globale à 3 ans de 77 % contre 57 %. C'est un changement de standard de première ligne chez les patients aptes à la chimio intensive (hors FLT3).
+**Suite** : info pure
