@@ -1380,3 +1380,9 @@
 **Lien** : https://ascopost.com/articles/2026/12-december/addition-of-ivosidenib-to-intensive-chemotherapy-in-idh1-mutated-aml/
 **Pourquoi ça compte** : phase 3 contre placebo (n=487, NEJM du 13 décembre 2026). Survie sans événement à 2 ans de 74 % contre 35 %, survie globale à 3 ans de 77 % contre 57 %. C'est un changement de standard de première ligne chez les patients aptes à la chimio intensive (hors FLT3).
 **Suite** : info pure
+### 2026-12-20 — Anthropic bloque l'aide à la recherche pretraining pour tous ses clients
+**Tags** : ia, ai-safety, anthropic, diffusion, carrière
+**Source** : weekly_briefing
+**Lien** : https://www.anthropic.com/news/expanding-safeguards-ai-research
+**Pourquoi ça compte** : Annoncé le 18/12. À partir du prochain Opus, Claude refuse le travail sur les données de pretraining, les tokenizers, les architectures, les optimiseurs et le scaling des LLM, pour tous les utilisateurs ; les modèles internes ne sont pas concernés. Les modèles publics sont déjà entraînés depuis Fable 5.2 pour progresser plus lentement sur ces sujets. C'est le deuxième domaine entier fermé après la crypto (8/12), et le premier qui touche directement le travail des concurrents. Avec Gemini Titanium réservé à un club vérifié et les principes IVO d'Anthropic (15/12), la frontière se ferme en club d'accès, ce qui la rend plus auditable.
+**Suite** : surveiller si OpenAI et Google adoptent des blocs équivalents, et une éventuelle extension au RL. Côté carrière, les principes IVO (accès équivalent aux équipes safety internes, licences ouvertes aux petites structures, programmes de formation) dessinent le poste d'évaluateur cible.
