@@ -1386,3 +1386,9 @@
 **Lien** : https://www.anthropic.com/news/expanding-safeguards-ai-research
 **Pourquoi ça compte** : Annoncé le 18/12. À partir du prochain Opus, Claude refuse le travail sur les données de pretraining, les tokenizers, les architectures, les optimiseurs et le scaling des LLM, pour tous les utilisateurs ; les modèles internes ne sont pas concernés. Les modèles publics sont déjà entraînés depuis Fable 5.2 pour progresser plus lentement sur ces sujets. C'est le deuxième domaine entier fermé après la crypto (8/12), et le premier qui touche directement le travail des concurrents. Avec Gemini Titanium réservé à un club vérifié et les principes IVO d'Anthropic (15/12), la frontière se ferme en club d'accès, ce qui la rend plus auditable.
 **Suite** : surveiller si OpenAI et Google adoptent des blocs équivalents, et une éventuelle extension au RL. Côté carrière, les principes IVO (accès équivalent aux équipes safety internes, licences ouvertes aux petites structures, programmes de formation) dessinent le poste d'évaluateur cible.
+### 2026-12-21 — Désignation d'un tuteur testamentaire pour les enfants (art. 403 C. civ.)
+**Tags** : serendipity, famille, admin
+**Source** : serendipity
+**Lien** : https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006427368/2009-01-01
+**Pourquoi ça compte** : Sans désignation, c'est le conseil de famille qui choisit le tuteur d'Anna, Tristan et César en cas de double décès. Seul le dernier parent vivant peut désigner, donc Sylvain ET Isa doivent chacun écrire la même désignation (testament olographe ou acte notarié), après accord de la personne choisie.
+**Suite** : conversation Sylvain/Isa sur le choix, puis rédaction en double.
