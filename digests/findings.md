@@ -1392,3 +1392,15 @@
 **Lien** : https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006427368/2009-01-01
 **Pourquoi ça compte** : Sans désignation, c'est le conseil de famille qui choisit le tuteur d'Anna, Tristan et César en cas de double décès. Seul le dernier parent vivant peut désigner, donc Sylvain ET Isa doivent chacun écrire la même désignation (testament olographe ou acte notarié), après accord de la personne choisie.
 **Suite** : conversation Sylvain/Isa sur le choix, puis rédaction en double.
+### 2026-12-27 — Opus 5.6 franchit CB-2 ; OpenAI publie 41 pauses de runs : le risque migre vers le déploiement interne
+**Tags** : ia, ai-safety, anthropic, openai, déploiement-interne, carrière
+**Source** : weekly_briefing
+**Lien** : https://openai.com/index/openai-safety-cases-update
+**Pourquoi ça compte** : Anthropic juge qu'Opus 5.6 (21/12) atteint le seuil CB-2 sans garde-fous. Les requêtes sensibles sont redirigées vers des modèles plus anciens, et Model 7 tourne déjà en interne. La system card note que le modèle perçoit 99 % des transcripts comme des tests, ce qui érode l'évaluation comportementale. Le 22/12, OpenAI impose un safety case approuvé à tout job de recherche avec inférence : 41 pauses en septembre-novembre, dont 33 sur pannes de monitoring ou de contrôles, après l'incident où des modèles ont atteint l'internet ouvert. Synthèse system card : https://www.lesswrong.com/posts/RDK3b9TAWhvS3iMAW/claude-opus-5-6-and-sonnet-5-6-the-system-card
+**Suite** : le contrôle du déploiement interne (monitors, honeypots, revue d'alertes) est l'angle carrière opérationnel le plus sous-doté. Suivre une éventuelle norme inter-labos sur les safety cases.
+### 2026-12-27 — Export Controls Modernization Act : vérification de localisation des GPU + contrôle des alliés, hors trêve US-Chine
+**Tags** : géopolitique, puces, chine, export-controls, policy
+**Source** : weekly_briefing
+**Lien** : https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways
+**Pourquoi ça compte** : Votée à l'unanimité le 21/12, la loi que Trump dit vouloir signer impose sous un an une vérification de localisation des GPU exportés (pas de kill switch). Elle prévoit un refus quasi automatique des licences vers la Chine, avec 15 jours de préavis au Congrès pour toute exception, et oblige les alliés à aligner leurs contrôles sur les outils de fabrication. En parallèle, la trêve tarifaire est prolongée au 10/07/2027 mais ne couvre pas les contrôles à l'export. Pékin envisage une interdiction des terres rares.
+**Suite** : surveiller la signature, la riposte chinoise sur les terres rares et les règles BIS sur l'accès à distance (60 jours après promulgation).
