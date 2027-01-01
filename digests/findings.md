@@ -1410,3 +1410,10 @@
 **Lien** : https://sparai.org/projects/sp27/spar_project_01m9w2sff1fwvt1ka41gh9vw1p/
 **Pourquoi ça compte** : Projet SPAR Spring 2027 (GoodheartLabs + Nathan Young/Swift Centre), 5 h/sem, fenêtre 23h–12h UTC. Track « Public Figure Prediction Leaderboard » = calibration + enquête sur déclarations publiques, transfert direct du profil poker/Chasing Fake Volume. Deadline 13 janvier 2027.
 **Suite** : candidater avant le 13/01 (cocher Senior Fellow) ; envisager un prototype leaderboard figures crypto FR comme artefact.
+
+### 2027-01-01 — Art Capital (Salon des Artistes Français) : vitrine annuelle pour Isa
+**Tags** : local, art, isa, annuel
+**Source** : local_activities
+**Lien** : https://www.artcapital.fr/
+**Pourquoi ça compte** : Chaque année en février au Grand Palais, Art Capital réunit le Salon des Artistes Français (depuis 1881), les Indépendants et Comparaisons. On y voit des milliers d'artistes vivants, avec beaucoup de figuratif, et c'est l'une des rares portes d'entrée grand public pour un peintre non représenté par une galerie. Édition 2027 : 18-21 février.
+**Suite** : Isa à voir sur place en 2027, puis regarder l'appel à candidatures pour l'édition 2028 (clôture généralement à l'automne, à vérifier).
