@@ -1404,3 +1404,10 @@
 **Lien** : https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways
 **Pourquoi ça compte** : Votée à l'unanimité le 21/12, la loi que Trump dit vouloir signer impose sous un an une vérification de localisation des GPU exportés (pas de kill switch). Elle prévoit un refus quasi automatique des licences vers la Chine, avec 15 jours de préavis au Congrès pour toute exception, et oblige les alliés à aligner leurs contrôles sur les outils de fabrication. En parallèle, la trêve tarifaire est prolongée au 10/07/2027 mais ne couvre pas les contrôles à l'export. Pékin envisage une interdiction des terres rares.
 **Suite** : surveiller la signature, la riposte chinoise sur les terres rares et les règles BIS sur l'accès à distance (60 jours après promulgation).
+
+### 2027-01-01 — SPAR AI for Epistemics : leaderboard public des prédictions (fit calibration)
+**Tags** : sydney, formation, ai-safety, forecasting, epistemics, spar, remote, deadline
+**Source** : sydney_opportunities
+**Lien** : https://sparai.org/projects/sp27/spar_project_01m9w2sff1fwvt1ka41gh9vw1p/
+**Pourquoi ça compte** : Projet SPAR Spring 2027 (GoodheartLabs + Nathan Young/Swift Centre), 5 h/sem, fenêtre 23h–12h UTC. Track « Public Figure Prediction Leaderboard » = calibration + enquête sur déclarations publiques, transfert direct du profil poker/Chasing Fake Volume. Deadline 13 janvier 2027.
+**Suite** : candidater avant le 13/01 (cocher Senior Fellow) ; envisager un prototype leaderboard figures crypto FR comme artefact.
