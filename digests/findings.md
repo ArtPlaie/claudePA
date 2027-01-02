@@ -1416,3 +1416,10 @@
 **Lien** : https://www.artcapital.fr/
 **Pourquoi ça compte** : Chaque année en février au Grand Palais, Art Capital réunit le Salon des Artistes Français (depuis 1881), les Indépendants et Comparaisons. On y voit des milliers d'artistes vivants, avec beaucoup de figuratif, et c'est l'une des rares portes d'entrée grand public pour un peintre non représenté par une galerie. Édition 2027 : 18-21 février.
 **Suite** : Isa à voir sur place en 2027, puis regarder l'appel à candidatures pour l'édition 2028 (clôture généralement à l'automne, à vérifier).
+
+### 2027-01-02 — MATS lance un tier « Senior Fellows » Policy & Governance (6 mois, remote au cas par cas)
+**Tags** : ai-safety, formation, mats, policy, remote, reconversion
+**Source** : ai_jobs_formations
+**Lien** : https://matsprogram.org/senior-fellows
+**Pourquoi ça compte** : Nouveau pilote lancé à l'été 2027. Il vise les pros expérimentés, et l'IA ou la cyber « en transition vers la policy » sont citées. Aucun passé AI safety n'est exigé. La durée est de six mois par défaut, le remote est possible au cas par cas, et on y entre en cochant une case dans le formulaire MATS standard. C'est la première porte MATS pensée pour un profil de reconversion plutôt que pour des étudiants. Limite : seuls sept streams P&G participent, et MATS ne fournit pas de visa UK pour Londres.
+**Suite** : candidature stage 1 avant le 10/01/2027. Si ça ne passe pas cet été, re-checker si le tier est reconduit en Winter 2028.
